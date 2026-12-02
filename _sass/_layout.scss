@@ -15,9 +15,16 @@ body {
   h5,
   h6 {
     font-family: "Source Serif 4", Georgia, serif;
+    font-optical-sizing: auto;
     font-weight: 600;
-    letter-spacing: 0;
+    letter-spacing: -0.01em;
     scroll-margin-top: 66px;
+  }
+
+  h1,
+  h2 {
+    letter-spacing: -0.018em;
+    text-wrap: balance;
   }
 }
 

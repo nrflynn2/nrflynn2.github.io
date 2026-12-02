@@ -2,6 +2,7 @@
 layout: page
 permalink: /talks/
 title: Talks
+eyebrow: Speaking
 nav: true
 nav_order: 6
 description: Selected talks, panels, and teaching-oriented presentations.

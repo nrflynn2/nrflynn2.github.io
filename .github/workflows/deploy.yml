@@ -7,12 +7,15 @@ on:
       - master
       - main
     paths:
+      - "_sass/**"
       - "assets/**"
+      - "files/**"
       - "**.bib"
       - "**.html"
       - "**.js"
       - "**.liquid"
       - "**/*.md"
+      - "**.scss"
       - "**.yml"
       - "Gemfile"
       - "Gemfile.lock"
@@ -35,12 +38,15 @@ on:
       - master
       - main
     paths:
+      - "_sass/**"
       - "assets/**"
+      - "files/**"
       - "**.bib"
       - "**.html"
       - "**.js"
       - "**.liquid"
       - "**/*.md"
+      - "**.scss"
       - "**.yml"
       - "Gemfile"
       - "Gemfile.lock"

@@ -26,8 +26,9 @@
         {% endif %}
       {% endif %}
       {% if entry.preview %}
+        {% capture preview_alt %}Preview figure for {{ entry.title | strip_html | escape }}{% endcapture %}
         {% if entry.preview contains '://' %}
-          <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
+          <img class="preview z-depth-1 rounded" src="{{ entry.preview }}" alt="{{ preview_alt }}">
         {% else %}
           {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
           {%
@@ -37,7 +38,7 @@
             sizes = "200px"
             class="preview z-depth-1 rounded"
             zoomable=true
-            alt=entry.preview
+            alt=preview_alt
           %}
         {% endif %}
       {% endif %}
@@ -50,7 +51,18 @@
     <div class="title">{{ entry.title }}</div>
     <!-- Author -->
     <div class="author">
+      {% assign has_et_al = false %}
+      {% assign last_author = entry.author_array | last %}
+      {% assign last_author_first = last_author.first | strip %}
+      {% assign last_author_last = last_author.last | downcase | strip %}
+      {% if last_author_last == 'others' and last_author_first == '' %}
+        {% assign has_et_al = true %}
+      {% endif %}
+
       {% assign author_array_size = entry.author_array | size %}
+      {% if has_et_al %}
+        {% assign author_array_size = author_array_size | minus: 1 %}
+      {% endif %}
 
       {% assign author_array_limit = author_array_size %}
       {% if site.max_author_limit and author_array_size > site.max_author_limit %}
@@ -79,7 +91,7 @@
 
         {%- if forloop.length > 1 -%}
           {% if forloop.first == false %},&nbsp;{% endif %}
-          {%- if forloop.last and author_array_limit == author_array_size %}and&nbsp;{% endif -%}
+          {%- if forloop.last and author_array_limit == author_array_size and has_et_al == false %}and&nbsp;{% endif -%}
         {% endif %}
         {%- if author_is_self -%}
           <em>
@@ -106,14 +118,14 @@
           {% assign more_authors_hide = more_authors_hide | append: 's' %}
         {%- endif -%}
         {% assign more_authors_show = '' %}
-        {%- for author in entry.author_array offset: author_array_limit -%}
+        {%- for author in entry.author_array offset: author_array_limit limit: more_authors -%}
           {% assign more_authors_show = more_authors_show | append: author.first | append: ' ' | append: author.last %}
           {% unless forloop.last %}
             {% assign more_authors_show = more_authors_show | append: ', ' %}
           {% endunless %}
         {%- endfor -%}
         {%- assign more_authors_show = more_authors_show | regex_replace: '([*∗†‡§¶‖&^]+)', '<sup>\1</sup>' -%}
-        , and
+        , {% unless has_et_al %}and {% endunless -%}
         <span
           class="more-authors"
           title="click to view {{ more_authors_hide }}"
@@ -133,6 +145,9 @@
           {{- more_authors_hide -}}
         </span>
       {% endif %}
+      {%- if has_et_al -%}
+        , <span class="et-al">et al.</span>
+      {%- endif -%}
       {% if entry.annotation %}
         <i
           class="fa-solid fa-circle-info ml-1"
@@ -196,7 +211,7 @@
         <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
       {% endif %}
       {% if entry.arxiv %}
-        <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
       {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>

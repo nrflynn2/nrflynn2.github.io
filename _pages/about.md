@@ -7,7 +7,7 @@ selected_papers: true
 description: Noah Flynn builds production AI systems, agentic research workflows, and machine learning tools for drug discovery.
 ---
 
-<main class="home-redesign">
+<div class="home-redesign">
   <section class="home-hero">
     <div class="home-hero-copy">
       <p class="eyebrow home-hero-eyebrow">Senior Research Scientist · Google Cloud AI · Gemini Enterprise</p>
@@ -28,6 +28,7 @@ description: Noah Flynn builds production AI systems, agentic research workflows
         <a class="brand-button-primary" href="{{ '/blog/' | relative_url }}">Read Blog &rarr;</a>
         <a class="brand-button-ghost" href="{{ '/book/' | relative_url }}">Book &rarr;</a>
         <a class="brand-button-ghost" href="{{ '/cv/' | relative_url }}">CV &rarr;</a>
+        <span class="home-hero-social" aria-label="Social links">{% include social.liquid %}</span>
       </div>
     </div>
   </section>
@@ -72,7 +73,10 @@ description: Noah Flynn builds production AI systems, agentic research workflows
       </p>
       <div class="home-bio-cta">
         <p>Working on a research collaboration, invited talk, or teaching project around AI systems or computational drug discovery?</p>
-        <a class="brand-button-primary" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">Reach Out &rarr;</a>
+        <div class="home-bio-cta-actions">
+          <a class="brand-button-primary" href="mailto:{{ site.email | encode_email }}">Email Me &rarr;</a>
+          <a class="brand-button-ghost" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn &rarr;</a>
+        </div>
       </div>
     </div>
     <div class="home-bio-focus" aria-labelledby="current-focus-heading">
@@ -80,15 +84,15 @@ description: Noah Flynn builds production AI systems, agentic research workflows
       <div class="now-grid">
         <div class="now-item">
           <span class="now-item-label">Research</span>
-          <p>Building agentic systems for Gemini Enterprise research, coding, and data science workflows at Google Cloud AI.</p>
+          <p>Long-context reasoning, tool use, and evaluation for Gemini Enterprise agents at Google Cloud AI.</p>
         </div>
         <div class="now-item">
           <span class="now-item-label">Writing</span>
-          <p><em>Build AI Drug Discovery Pipelines</em> is 100% complete with Manning and nearing full release: real case studies, PyTorch code, and practical molecular science.</p>
+          <p>Wrapping up <em>Build AI Drug Discovery Pipelines</em> for Manning release alongside technical essays on ML for pharma.</p>
         </div>
         <div class="now-item">
           <span class="now-item-label">Teaching</span>
-          <p>Teaching graduate molecular science and software engineering at UC Berkeley, from RDKit and PyTorch to graph neural networks and generative design.</p>
+          <p>Leading UC Berkeley's CHEM 274B and mentoring MSSE capstones in RDKit, PyTorch, and molecular ML.</p>
         </div>
       </div>
     </div>
@@ -103,7 +107,7 @@ description: Noah Flynn builds production AI systems, agentic research workflows
     </div>
     <div class="work-list">
       {% include work-row.html year="2026" title="Build AI Drug Discovery Pipelines" venue="Manning" type="Book" href="/book/" %}
-      {% include work-row.html year="2026" title="DREAM" venue="Preprint" type="Paper" href="/publications/#li2026dreambench" %}
+      {% include work-row.html year="2026" title="DREAM" venue="ACL" type="Paper" href="/publications/#li2026dreambench" %}
       {% include work-row.html year="2026" title="COMPASS" venue="TMLR / arXiv" type="Paper" href="/publications/#flynn2025compass" %}
       {% include work-row.html year="2025" title="Designing Medicines from Scratch" venue="PyTorch Conference" type="Talk" href="/talks/" %}
       {% include work-row.html year="2024" title="Amazon Nova Family of Models" venue="Amazon AGI" type="Model" href="/publications/#amazonnova2024" %}
@@ -115,14 +119,14 @@ description: Noah Flynn builds production AI systems, agentic research workflows
     <div class="home-section-header">
       <div>
         {% include eyebrow.html text="Community" %}
-        <h2 id="community-heading">Select Projects I've Enjoyed Beyond my Day Job</h2>
+        <h2 id="community-heading">Select Projects I've Enjoyed Beyond My Day Job</h2>
       </div>
     </div>
     <p>
       I spend a lot of time outside my day job helping people take technical work and make it teachable or fundable.
     </p>
     <div class="work-list">
-      <div class="work-row">
+      <div class="work-row work-row--static">
         <span class="work-row-year">2025</span>
         <span class="work-row-main">
           <span class="work-row-title">Berkeley SkyDeck Technical Advisor</span>
@@ -131,7 +135,7 @@ description: Noah Flynn builds production AI systems, agentic research workflows
         <span class="work-row-meta">Berkeley, CA</span>
         <span class="work-row-type">Advising</span>
       </div>
-      <div class="work-row">
+      <div class="work-row work-row--static">
         <span class="work-row-year">2022</span>
         <span class="work-row-main">
           <span class="work-row-title">Boston University New Venture Competition</span>
@@ -140,7 +144,7 @@ description: Noah Flynn builds production AI systems, agentic research workflows
         <span class="work-row-meta">Boston, MA</span>
         <span class="work-row-type">Venture</span>
       </div>
-      <div class="work-row">
+      <div class="work-row work-row--static">
         <span class="work-row-year">2016-2017</span>
         <span class="work-row-main">
           <span class="work-row-title">Director, UIUC Engineering Open House</span>
@@ -162,4 +166,4 @@ description: Noah Flynn builds production AI systems, agentic research workflows
     </div>
     {% include selected_papers.liquid %}
   </section>
-</main>
+</div>

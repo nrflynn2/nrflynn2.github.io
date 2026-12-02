@@ -2,6 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Teaching
+eyebrow: Education
 nav: true
 nav_order: 5
 description: UC Berkeley CHEM 274B teaching, course materials, and molecular machine learning topics.

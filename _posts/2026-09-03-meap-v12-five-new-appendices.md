@@ -33,7 +33,7 @@ faq_schema: |
         "name": "Do existing MEAP owners have to pay for version 12?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Manning MEAP updates are included with the original purchase, so version 12 is already available in the account of anyone who owns the MEAP. There is nothing to buy and nothing to claim. Readers who do not own the book yet can buy it at manning.com, and Manning is running a Labor Day sale from September 3 through September 7 in 2026 with all titles at half price, applied automatically without a discount code."
+          "text": "No. Manning MEAP updates are included with the original purchase, so version 12 is already available in the account of anyone who owns the MEAP. There is nothing to buy and nothing to claim. Readers who do not own the book yet can buy it at manning.com and use code au35fly for 35% off."
         }
       },
       {
@@ -80,7 +80,7 @@ v12 is very likely the last MEAP update before production!
 - **The data catalog went from 19 resources to 84,** current to 2026.
 - **The code repository got a full quality pass:** hardware portability for local runs, bug fixes, dependency modernization, and new notebooks for Chapter 13 and Appendix I.
 - **About twenty reviewers** read the manuscript and provided useful feedback and corrections, which have led to improvements in the overall quality of the book. Thank you to all reviewers.
-- **v12 is very likely the last MEAP update before production.** If you already own the MEAP, v12 is yours at no extra cost. If not, Manning is running a Labor Day sale from September 3 through September 7 with everything at half price.
+- **v12 is very likely the last MEAP update before production.** If you already own the MEAP, v12 is yours at no extra cost. If not, you can use code `au35fly` for 35% off at Manning.
 
 <!-- FIGURE 1 - Map of the whole book with v12 status encoded per chapter and appendix -->
 <picture>
@@ -175,7 +175,7 @@ Copyedit, figure finalization, an errata pass, and other miscellaneous productio
 
 If you find something wrong, let me know. The repository also welcomes issues and pull requests.
 
-If you have the MEAP, v12 is already in your account. If you do not, Manning's Labor Day sale runs September 3 through September 7 with everything at half price, applied automatically at [Manning](https://www.manning.com/books/build-ai-drug-discovery-pipelines?utm_source=flynn&utm_medium=affiliate&utm_campaign=book_flynn_machine_2_29_24&a_aid=flynn&a_bid=ddb44578&chan=mm_website).
+If you have the MEAP, v12 is already in your account. If you do not, you can pick up the book with code **au35fly** for 35% off at [Manning](https://www.manning.com/books/build-ai-drug-discovery-pipelines?utm_source=flynn&utm_medium=affiliate&utm_campaign=book_flynn_machine_2_29_24&a_aid=flynn&a_bid=ddb44578&chan=mm_website).
 
 
 ## Further reading

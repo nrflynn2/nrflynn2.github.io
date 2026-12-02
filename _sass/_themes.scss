@@ -6,7 +6,7 @@
   --global-bg-color: #f4efe4;
   --global-code-bg-color: #fbf8f1;
   --global-text-color: #1f3a52;
-  --global-text-color-light: #5b7388;
+  --global-text-color-light: #4c6377;
   --global-theme-color: #3a7088;
   --global-hover-color: #1f3a52;
   --global-hover-text-color: #{$white-color};
@@ -101,17 +101,17 @@ html[data-theme="dark"] {
   --global-newsletter-text-color: #{$grey-color-dark};
 
   --global-tip-block: #42b983;
-  --global-tip-block-bg: #e2f5ec;
-  --global-tip-block-text: #215d42;
-  --global-tip-block-title: #359469;
-  --global-warning-block: #e7c000;
-  --global-warning-block-bg: #fff8d8;
-  --global-warning-block-text: #6b5900;
-  --global-warning-block-title: #b29400;
-  --global-danger-block: #c00;
-  --global-danger-block-bg: #ffe0e0;
-  --global-danger-block-text: #600;
-  --global-danger-block-title: #c00;
+  --global-tip-block-bg: rgba(66, 185, 131, 0.12);
+  --global-tip-block-text: #d6f5e6;
+  --global-tip-block-title: #6ee7b7;
+  --global-warning-block: #f59e0b;
+  --global-warning-block-bg: rgba(245, 158, 11, 0.12);
+  --global-warning-block-text: #fef3c7;
+  --global-warning-block-title: #fcd34d;
+  --global-danger-block: #f87171;
+  --global-danger-block-bg: rgba(248, 113, 113, 0.12);
+  --global-danger-block-text: #fee2e2;
+  --global-danger-block-title: #fca5a5;
 
   .repo-img-light {
     display: none;
@@ -285,18 +285,20 @@ html[data-theme-setting="light"] {
 
   &__cta {
     display: inline-block;
-    background: var(--global-amber-color);
-    color: #ffffff;
-    font-weight: 700;
-    font-size: 0.9rem;
-    padding: 0.5rem 1.25rem;
-    border-radius: 0.375rem;
-    text-decoration: none;
-    transition: opacity 0.15s ease;
+    background: #f59e0b;
+    color: #132638 !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.6rem 1.25rem;
+    border-radius: 999px;
+    text-decoration: none !important;
+    transition: opacity 0.15s ease, background-color 0.15s ease;
 
-    &:hover {
-      opacity: 0.88;
-      color: #ffffff;
+    &:hover,
+    &:focus {
+      background: #fbbf24;
+      color: #132638 !important;
+      text-decoration: none !important;
     }
   }
 }

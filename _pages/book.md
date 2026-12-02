@@ -1,11 +1,13 @@
 ---
 layout: page
 title: Book
+eyebrow: Book
 heading: Build AI Drug Discovery Pipelines
 permalink: /book/
 nav: true
 nav_order: 2
 description: Build AI Drug Discovery Pipelines is a practical Manning book on using PyTorch, cheminformatics, and modern ML to solve real pharmaceutical research problems.
+hide_description: true
 og_image: https://noahrflynn.com/assets/img/og/book.png?v=2
 ---
 
@@ -14,36 +16,36 @@ og_image: https://noahrflynn.com/assets/img/og/book.png?v=2
     <img
       src="{{ '/assets/img/book_cover.jpg' | relative_url }}"
       alt="Build AI Drug Discovery Pipelines book cover"
-      class="img-fluid rounded z-depth-1"
+      class="img-fluid book-cover-img"
       style="max-width: 280px;"
     >
   </div>
   <div class="col-12 col-md-8">
-    <p class="lead text-muted">Hands-on deep learning for pharmaceutical research, from molecular fingerprints to AlphaFold.</p>
+    <p class="book-lead">Hands-on deep learning for pharmaceutical research, from molecular fingerprints to AlphaFold.</p>
 
     <p><strong>Status:</strong> all chapters are available in Manning MEAP and the manuscript is 100% complete. MEAP v12 shipped in September 2026 with five new appendices; Manning currently lists publication for November 2026.</p>
 
-    <p>This book teaches machine learning and deep learning through real drug discovery case studies. Each chapter starts with a concrete pharmaceutical problem--screening antimalarial compounds, predicting cancer drug targets, generating new molecules--then walks through the code and modeling decisions needed to reproduce and extend the work in PyTorch.</p>
+    <p>This book teaches machine learning and deep learning through real drug discovery case studies. Each chapter starts with a concrete pharmaceutical problem&mdash;screening antimalarial compounds, predicting cancer drug targets, generating new molecules&mdash;then walks through the code and modeling decisions needed to reproduce and extend the work in PyTorch.</p>
 
     <p>No chemistry background is required. If you know Python and basic ML, the book builds the molecular science as you go. If you are a chemist, biologist, or pharmacologist learning ML, the modeling concepts stay anchored in problems you already care about.</p>
 
     <p>Written during my PhD, sharpened while teaching at UC Berkeley, and informed by production AI work at Amazon scale and Google Cloud AI. It is the practical bridge I wanted when I started.</p>
 
-    <div class="mt-4">
+    <div class="book-actions mt-4">
       <a
         href="https://www.manning.com/books/build-ai-drug-discovery-pipelines?utm_source=flynn&utm_medium=affiliate&utm_campaign=book_flynn_machine_2_29_24&a_aid=flynn&a_bid=ddb44578&chan=mm_website"
-        class="btn btn-book-primary me-2"
+        class="brand-button-primary"
         target="_blank"
         rel="noopener"
       >Get the Book &rarr;</a>
       <a
         href="https://github.com/nrflynn2/ml-drug-discovery"
-        class="btn btn-book-secondary"
+        class="brand-button-ghost"
         target="_blank"
         rel="noopener"
       >View Code &rarr;</a>
     </div>
-    <p class="mt-2" style="font-size: 0.85rem; color: var(--global-text-color-light);">
+    <p class="mt-2 book-discount-note">
       Use code <strong class="book-discount-code">au35fly</strong> for 35% off <a href="https://www.manning.com/books/build-ai-drug-discovery-pipelines?utm_source=flynn&utm_medium=affiliate&utm_campaign=book_flynn_machine_2_29_24&a_aid=flynn&a_bid=ddb44578&chan=mm_website" target="_blank" rel="noopener">at Manning</a>.
     </p>
   </div>
@@ -146,41 +148,48 @@ He has also worked at AbbVie and Merck on applications ranging from gene regulat
 {% endhighlight %}
 
 <style>
-.btn-book-primary {
-  background-color: var(--global-hover-color);
-  color: #fff !important;
-  border: 1px solid var(--global-hover-color);
-  padding: 0.5rem 1.2rem;
-  border-radius: 999px;
-  font-weight: 500;
-  font-size: 0.95rem;
-  text-decoration: none !important;
-  display: inline-block;
-  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+.book-cover-img {
+  border-radius: 3px 6px 6px 3px;
+  box-shadow:
+    inset 3px 0 6px rgba(255, 255, 255, 0.16),
+    inset -1px 0 2px rgba(0, 0, 0, 0.12),
+    0 18px 38px rgba(19, 38, 56, 0.24);
 }
-.btn-book-primary:hover {
-  background-color: var(--global-theme-color);
-  border-color: var(--global-theme-color);
-  color: #fff !important;
+html[data-theme="dark"] .book-cover-img {
+  box-shadow:
+    inset 3px 0 6px rgba(255, 255, 255, 0.14),
+    0 20px 44px rgba(0, 0, 0, 0.45);
 }
-.btn-book-secondary {
-  background-color: transparent;
-  color: var(--global-text-color) !important;
-  border: 1px solid var(--global-divider-color);
-  padding: 0.5rem 1.2rem;
-  border-radius: 999px;
-  font-weight: 500;
-  font-size: 0.95rem;
-  text-decoration: none !important;
-  display: inline-block;
-  transition: border-color 160ms ease, color 160ms ease;
+.book-lead {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: var(--global-text-color-light);
+  margin-bottom: 1rem;
 }
-.btn-book-secondary:hover {
-  border-color: var(--global-theme-color);
-  color: var(--global-hover-color) !important;
+.book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.book-discount-note {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
 }
 .book-discount-code {
-  color: var(--global-theme-color);
+  display: inline-block;
+  padding: 0.08em 0.45em;
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  border-radius: 4px;
+  background: rgba(217, 119, 6, 0.1);
+  color: #92400e;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.88em;
+  font-weight: 500;
+}
+html[data-theme="dark"] .book-discount-code {
+  border-color: rgba(245, 158, 11, 0.36);
+  background: rgba(245, 158, 11, 0.14);
+  color: #fcd34d;
 }
 .book-use-cases {
   margin: 2rem 0 2.5rem;
@@ -202,6 +211,14 @@ He has also worked at AbbVie and Merck on applications ranging from gene regulat
   border: 1px solid var(--global-divider-color);
   border-radius: 8px;
   box-shadow: 0 16px 40px rgba(12, 68, 124, 0.08);
+}
+html[data-theme="dark"] .book-use-cases-figure {
+  background: #ebe5d8;
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.32);
+}
+html[data-theme="dark"] .book-use-cases-figure img {
+  filter: brightness(0.95);
 }
 .book-use-cases-figure picture {
   display: block;

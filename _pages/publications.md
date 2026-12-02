@@ -2,6 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
+eyebrow: Research
 description: Peer-reviewed papers, preprints, technical reports, and book citations by Noah Flynn.
 nav: true
 nav_order: 4
